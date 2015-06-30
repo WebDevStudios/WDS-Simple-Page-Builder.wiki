@@ -14,4 +14,4 @@ Adding template parts to the Global Layout works exactly the same as it does on 
 * Click "Add another template part" to add more parts
 * Reorder the parts using the ⌃ and ⌵ buttons.
 
-[Using Custom Layouts →](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Custom-Layouts)
+[Setting Saved Layouts →](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Saved-Layouts)
