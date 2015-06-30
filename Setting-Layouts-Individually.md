@@ -16,3 +16,5 @@ You can click the "Add another template part" button to add another template par
 * The Page Builder meta box only appears when that post type has been allowed on the [Page Builder options page](#).
 
 ![Allowed Post Types](https://cldup.com/mv6rz-URZY-3000x3000.png)
+
+[Setting Custom Layouts Globally →](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Layouts-Globally)
