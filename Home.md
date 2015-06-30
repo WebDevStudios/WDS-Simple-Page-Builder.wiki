@@ -12,4 +12,4 @@ As a content editor, all I need to know is that there are these _things_ (templa
 
 From a developer perspective, we need to be more aware of the "magic" that goes into these template parts in terms of how they are built and how they interact with the theme template files.
 
-[Building Template Parts for Page Builder(#)
+[Building Template Parts for Page Builder](#)
