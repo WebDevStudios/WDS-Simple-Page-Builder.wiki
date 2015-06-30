@@ -10,6 +10,16 @@ As a content editor, all I need to know is that there are these _things_ (templa
 
 [Using the Page Builder](#)
 
-From a developer perspective, we need to be more aware of the "magic" that goes into these template parts in terms of how they are built and how they interact with the theme template files.
+From a developer perspective, we need to be more aware of that "magic" that goes into these template parts in terms of how they are built and how they interact with the theme template files.
 
 [Building Template Parts for Page Builder](#)
+
+### What Simple Page Builder _Does_
+
+WDS Simple Page Builder adds functionality that can be used much like a standard `get_template_part` function in WordPress. Where it performs _better_ than `get_template_part` is in the fact that you (or your content editors) have the ability to customize not only _which_ template parts are included in a page layout, but _in what order_ they appear. There are three ways that layouts can be built for posts and pages: individually (per post/page), globally (default for all posts/pages) and through saved layouts.
+
+#### Setting Custom Layouts _Individually_
+
+By default, the Simple Page Builder applies to _pages_ (e.g. the built-in `page` post type). This makes sense -- pages are usually finite, and sites might require vastly different layouts on different pages. Using WDS Simple Page Builder in this case will save you from having to build a lot of custom template files. Instead, if you use template parts extensively to create modular components, those components can be added, removed and rearranged via the meta box that appears under the post content.
+
+![Page Builder meta box](https://cldup.com/WLCWWkzgN7-3000x3000.png)
