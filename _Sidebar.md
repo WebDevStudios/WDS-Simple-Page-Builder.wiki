@@ -1,1 +1,0 @@
-Does this replace the default sidebar?
