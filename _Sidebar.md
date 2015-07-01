@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki)
+[**Wiki home**](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki)
 
 **User**
 * [Getting Started](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Using-the-Page-Builder)
