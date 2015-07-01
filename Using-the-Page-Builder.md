@@ -43,3 +43,13 @@ The `do_action` above would load a _specific_ layout (if it exists) named "singl
 ![Saved Layout](https://cldup.com/tF6Bt_ranc-3000x3000.png)
 
 [More about Saved Layouts →](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Saved-Layouts)
+
+#### In the Loop or Outside the Loop?
+
+_So...where do I put the `do_action`?_
+
+This is an interesting question because it depends a lot on what your template parts are _doing_ and what type of content they will be rendering, specifically if they expect to be in the Loop (using template tags like `the_title` and `the_permalink` that only work after `the_post` or `setup_postdata` has run) or if they are more generic (like pulling in a Twitter feed). 
+
+My recommendation is to _assume all template parts are being used **outside the Loop**_ to avoid any potential in-the-Loop/out-of-the-Loop problems. If everything is built assuming it's used outside the Loop, you can still use `get_queried_object` on whatever pages you're adding the template parts to to get the `WP_Query` (for archive pages) or `WP_Post` (for singular pages) object or add your own `WP_Query` to your template part without clashing with the current query.
+
+There are some times where this might not be possible. For example, if you are using template parts to load components that _must_ be used inside the Loop (like comments). For those situations, you can call the `do_action` twice in your template -- once inside the Loop (using a specific, named layout), and once outside the Loop (using the default settings for that singular post or post type). An example `single.php` that uses the `do_action` inside _and_ outside the Loop is available [here](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Example-single.php).
