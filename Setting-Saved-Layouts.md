@@ -28,4 +28,4 @@ In the example below, I've named by saved layout `single-post` and the do action
 
 ![Named Layout](https://cldup.com/tF6Bt_ranc-3000x3000.png)
 
-[Adding Support for WDS Simple Page Builder in Your Theme →](#)
+[Adding Support for WDS Simple Page Builder in Your Theme →](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Using-the-Page-Builder#for-developers)
