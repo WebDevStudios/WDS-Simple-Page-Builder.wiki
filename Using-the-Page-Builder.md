@@ -24,3 +24,22 @@ If you're building a theme for yourself or a client, there are a few things you 
 
 #### Adding the `do_action`
 
+Adding the Page Builder action is really simple.
+
+```
+<?php do_action( 'wds_page_builder_load_parts' ); ?>
+```
+
+That code will kick the Page Builder off and load the template parts that were defined in the individual post (if you're editing a singular theme template file like `single.php` or `page.php`), the default layout for that post type (if defined in the [options page](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Options#saved-layouts)) or the [default layout](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Options#global-template-parts) (if it exists, if that post type is set to always use the page builder and nothing else was set).
+
+You can also call _specific_ layouts in your theme files. This uses the optional second parameter in the `do_action` call which takes the name of the layout you want to load.
+
+```
+<?php do_action( 'wds_page_builder_load_parts', 'single-post' ); ?>
+```
+
+The `do_action` above would load a _specific_ layout (if it exists) named "single-post". That layout would be saved on the Page Builder Options page and might look like this:
+
+![Saved Layout](https://cldup.com/tF6Bt_ranc-3000x3000.png)
+
+[More about Saved Layouts →](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Saved-Layouts)
