@@ -1,4 +1,4 @@
-# Example `single.php` using the `do_action` both _inside_ and _outside_ the Loop
+### Example `single.php` using the `do_action` both _inside_ and _outside_ the Loop
 
 ```
 <?php
