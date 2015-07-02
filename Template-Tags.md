@@ -1,0 +1,49 @@
+##### register_page_builder_layout( $layout_name = '', $parts_array = array(), $user_editable = false )
+
+**$layout_name** is required and is a unique name for the layout like you'd give any named layout.
+
+**$parts_array** is required and is an array of template parts to load into this layout. The parts are identified by their "slug" (e.g. the template filename with the prefix (part- or whatever your prefix is set to on the Options page) and the filename (.php) omitted.
+
+**$user_editable** is an optional, boolean value that determines where the layout will be saved. If set to true, the layout gets added to the Page Builder Options page under Saved Layouts. After it's initially registered, the user can edit it normally. If set to false (or omitted), it's a hard-coded array of templates defined in the register_page_builder_layout function. If that array of templates changes but the name stays the same (e.g. you changed which template parts were registered to that specific named layout), the previous layout will be overwritten by the new, updated layout.
+
+See [Registering Layouts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Registering-Layouts) for more documentation and examples.
+
+Source: [inc/template-tags](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L3-L91)
+
+##### wds_page_builder_load_parts( $parts = '' )
+
+Load an array of template parts (by slug). If a string is passed, it can be used as a wrapper for the wds_page_builder_load_parts action.
+
+**$parts** (Optional) A specific layout or an array of parts to display
+
+**Examples**
+```
+<?php wds_page_builder_load_parts( 'test-layout-2' ); ?>
+```
+This will do the same thing as `do_action( 'wds_page_builder_load_parts', 'test-layout-2' )`.
+
+```
+<?php wds_page_builder_load_parts( array(
+     'instagram',
+     'author-bio',
+     'related-posts',
+) ); ?>
+```
+This will explicitly load the three named template parts by their slug.
+
+Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L93-L112)
+
+##### wds_page_builder_load_part( $part = '' )
+
+Load a specific template part by its slug. Functions similar to `get_template_part` but checks whether they exist and identifies parts by their slug. Used by `wds_page_builder_load_parts`.
+
+**$part** The part slug
+
+**Example**
+
+```
+<?php wds_page_builder_load_part( 'comments' ); ?>
+```
+This will load a template part named `part-comments.php`.
+
+Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L114-L127)
