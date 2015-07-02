@@ -12,5 +12,6 @@
 * [Creating Named Layouts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Saved-Layouts#creating-named-layouts)
 * [Registering Layouts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Registering-Layouts)
 * [Building Template Parts for Page Builder](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Building-Template-Parts-for-Page-Builder)
+* [Template Tags](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Template-Tags)
 * [Example `single.php`](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Example-single.php)
 * [Layout Hierarchy](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Layout-Hierarchy)
