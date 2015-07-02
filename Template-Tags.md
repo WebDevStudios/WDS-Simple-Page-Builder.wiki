@@ -1,4 +1,4 @@
-##### register_page_builder_layout( $layout_name = '', $parts_array = array(), $user_editable = false )
+##### `register_page_builder_layout( $layout_name = '', $parts_array = array(), $user_editable = false )`
 
 **$layout_name** is required and is a unique name for the layout like you'd give any named layout.
 
@@ -10,7 +10,7 @@ See [Registering Layouts](https://github.com/WebDevStudios/WDS-Simple-Page-Build
 
 Source: [inc/template-tags](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L3-L91)
 
-##### wds_page_builder_load_parts( $parts = '' )
+##### `wds_page_builder_load_parts( $parts = '' )`
 
 Load an array of template parts (by slug). If a string is passed, it can be used as a wrapper for the wds_page_builder_load_parts action.
 
@@ -33,7 +33,7 @@ This will explicitly load the three named template parts by their slug.
 
 Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L93-L112)
 
-##### wds_page_builder_load_part( $part = '' )
+##### `wds_page_builder_load_part( $part = '' )`
 
 Load a specific template part by its slug. Functions similar to `get_template_part` but checks whether they exist and identifies parts by their slug. Used by `wds_page_builder_load_parts`.
 
