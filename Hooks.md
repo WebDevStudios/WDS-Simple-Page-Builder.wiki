@@ -9,19 +9,19 @@ Source: [inc/functions.php](https://github.com/WebDevStudios/WDS-Simple-Page-Bui
 ####`wds_page_builder_after_load_parts`
 Fired after _all_ the template parts are loaded.
 
-Since 1.4
+Since 1.4  
 Source: [inc/functions.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/functions.php#L144)
 
 ####`wds_page_builder_before_load_template`
 Fired before _each_ template part is loaded.
 
-Since 1.4
+Since 1.4  
 Source: [inc/functions.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/functions.php#L178)
 
 ####`wds_page_builder_after_load_template`
 Fired after _each_ template part is loaded.
 
-Since 1.4
+Since 1.4  
 Source: [inc/functions.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/functions.php#L180)
 
 ##Filters
@@ -29,13 +29,13 @@ Source: [inc/functions.php](https://github.com/WebDevStudios/WDS-Simple-Page-Bui
 ####`wds_page_builder_parts_directory`
 Overrides the Page Builder template parts directory from the one set on the options page.
 
-Since 1.4
+Since 1.4  
 Source: [inc/options.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/options.php#L259)
 
 ####`wds_page_builder_parts_prefix`
 Overrides the Page Builder template part prefix from the one set on the options page.
 
-Since 1.4
+Since 1.4  
 Source: [inc/options.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/options.php#L251)
 
 ####`wds_page_builder_post_types`
@@ -51,12 +51,12 @@ function just_my_post_types( $post_types ) {
 }
 ```
 
-Since 1.4
+Since 1.4  
 Source: [inc/options.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/options.php#L195)  
 More info: [get_post_types](https://codex.wordpress.org/Function_Reference/get_post_types)
 
 ####`wds_page_builder_options_title`
 Filters the Page Builder options page title.
 
-Since 1.4
+Since 1.4  
 Source: [inc/options.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/options.php#L39)
