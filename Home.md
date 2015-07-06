@@ -1,3 +1,5 @@
+![WDS Simple Page Builder](https://raw.githubusercontent.com/WebDevStudios/WDS-Simple-Page-Builder/master/assets/banner-1544x500.png)
+
 # What is WDS Simple Page Builder?
 
 WDS Simple Page Builder was developed with one main underlying idea: that content editors (the people choosing the layout of a page) should not be required to know HTML or CSS. This is an important distinction and it informs all the development decisions of the plugin.
