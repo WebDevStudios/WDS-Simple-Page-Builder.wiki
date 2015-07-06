@@ -10,6 +10,14 @@ See [Registering Layouts](https://github.com/WebDevStudios/WDS-Simple-Page-Build
 
 Source: [inc/template-tags](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L3-L91)
 
+##### `unregister_page_builder_layout( $layout_name = '' )`
+
+Delete a saved layout. If `all` is passed, delete all the saved layouts.
+
+**$layout_name** is required and is the unique name for the layout you want to remove. Pass `all` to delete all saved layouts.
+
+Source: [inc/template-tags](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L93-L1000)
+
 ##### `wds_page_builder_load_parts( $parts = '' )`
 
 Load an array of template parts (by slug). If a string is passed, it can be used as a wrapper for the wds_page_builder_load_parts action.
