@@ -64,5 +64,5 @@ Source: [inc/options.php](https://github.com/WebDevStudios/WDS-Simple-Page-Build
 ####`page_builder_classes`
 Filters the array of classes added to each template part.
 
-Since 1.5
+Since 1.5  
 Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L246)
