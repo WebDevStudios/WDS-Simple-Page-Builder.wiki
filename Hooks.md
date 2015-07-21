@@ -60,3 +60,8 @@ Filters the Page Builder options page title.
 
 Since 1.4  
 Source: [inc/options.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/options.php#L39)
+
+####`page_builder_classes`
+Filters the array of classes added to each template part.
+
+[Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L246)
