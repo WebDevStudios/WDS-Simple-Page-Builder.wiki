@@ -25,11 +25,12 @@ Load an array of template parts (by slug). If a string is passed, it can be used
 **$parts** (Optional) A specific layout or an array of parts to display
 
 **Examples**  
-`<?php
+`<?php`
 ```php
 wds_page_builder_load_parts( 'test-layout-2' );
 ```
-`?>  
+`?>`
+
 This will do the same thing as `do_action( 'wds_page_builder_load_parts', 'test-layout-2' )`.
 
 ```php
