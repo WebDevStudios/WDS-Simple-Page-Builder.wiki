@@ -55,3 +55,20 @@ Load a specific template part by its slug. Functions similar to `get_template_pa
 This will load a template part named `part-comments.php`.
 
 Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L114-L127)
+
+####`page_builder_class( $class = '' )`
+
+Display the classes for the template part wrapper
+
+**$class** One or more classes to add to the class list
+
+**Example**
+
+```php
+<div <?php page_builder_class( 'my-new-class' ); ?>>
+     <!-- do stuff -->
+</div>
+```
+
+Since 1.5
+Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php##L206-L215)
