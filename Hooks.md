@@ -66,3 +66,9 @@ Filters the array of classes added to each template part.
 
 Since 1.5  
 Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L246)
+
+####`wds_page_builder_container_class`
+Filters the main Page Builder container class.
+
+Since 1.5  
+Source: [inc/options.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/options.php#L291)
