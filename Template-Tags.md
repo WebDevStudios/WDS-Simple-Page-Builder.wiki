@@ -59,7 +59,7 @@ Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page
 
 ####`page_builder_class( $class = '' )`
 
-Display the classes for the template part wrapper
+Display the classes for the template part wrapper.
 
 **$class** One or more classes to add to the class list
 
@@ -71,5 +71,39 @@ Display the classes for the template part wrapper
 </div>
 ```
 
-Since 1.5
+Since 1.5  
 Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php##L206-L215)
+
+####`get_page_builder_class( $class = '' )`
+
+Retrieve the class names for the template part as an array. Use `page_builder_class` if you want the classes to output in a div (or not as an array).
+
+Based on post_class, but we're not getting as much information as post_class. We just want to return a generic class, the current template part slug, and any custom class names that were passed to the function.
+
+**$class** One or more classes to add to the class list
+
+**Example**
+```php
+echo '<div class="' . join( ' ', get_page_builder_class( $class ) ) . '">';
+```
+
+Since 1.5  
+Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L217-L250)
+
+####`get_page_builder_parts()`
+
+Gets an array of page builder parts.
+
+**Note**, this function ONLY returns values AFTER the parts have been loaded, so hook into `wds_page_builder_after_load_parts` or later for this to be populated.
+
+**Example**
+```php
+function get_template_parts() {
+     $parts = get_page_builder_parts()
+     /* ...do something with $parts... */
+}
+add_action( 'wds_page_builder_after_load_parts', 'get_template_parts' );
+```
+
+Since 1.5  
+Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L252-L263)
