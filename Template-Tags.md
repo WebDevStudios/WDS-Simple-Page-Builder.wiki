@@ -25,12 +25,12 @@ Load an array of template parts (by slug). If a string is passed, it can be used
 **$parts** (Optional) A specific layout or an array of parts to display
 
 **Examples**
-```
+```php
 <?php wds_page_builder_load_parts( 'test-layout-2' ); ?>
 ```
 This will do the same thing as `do_action( 'wds_page_builder_load_parts', 'test-layout-2' )`.
 
-```
+```php
 <?php wds_page_builder_load_parts( array(
      'instagram',
      'author-bio',
@@ -49,7 +49,7 @@ Load a specific template part by its slug. Functions similar to `get_template_pa
 
 **Example**
 
-```
+```php
 <?php wds_page_builder_load_part( 'comments' ); ?>
 ```
 This will load a template part named `part-comments.php`.
@@ -64,7 +64,7 @@ Display the classes for the template part wrapper
 
 **Example**
 
-```php
+```html
 <div <?php page_builder_class( 'my-new-class' ); ?>>
      <!-- do stuff -->
 </div>
