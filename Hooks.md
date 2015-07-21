@@ -72,3 +72,11 @@ Filters the main Page Builder container class.
 
 Since 1.5  
 Source: [inc/options.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/options.php#L291)
+
+####`wds_page_builder_wrapper`
+Filter the wrapper markup.
+
+Note, there's no filter for what the closing markup would look like, so if the container element is being changed, make sure to only change the container by filtering `wds_page_builder_container`.
+
+Since 1.5  
+Source: [inc/functions.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/functions.php#L271)
