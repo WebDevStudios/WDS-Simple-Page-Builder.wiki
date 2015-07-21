@@ -1,4 +1,5 @@
-#### `register_page_builder_layout( $layout_name = '', $parts_array = array(), $user_editable = false )`
+#### ```php 
+register_page_builder_layout( $layout_name = '', $parts_array = array(), $user_editable = false )```
 
 **$layout_name** is required and is a unique name for the layout like you'd give any named layout.
 
