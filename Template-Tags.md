@@ -84,7 +84,7 @@ Based on post_class, but we're not getting as much information as post_class. We
 
 **Example**
 ```php
-echo '<div class="' . join( ' ', get_page_builder_class( $class ) ) . '">';
+echo '<div class="' . join( ' ', get_page_builder_class( 'my-class' ) ) . '">';
 ```
 
 Since 1.5  
