@@ -133,7 +133,7 @@ Function to programmatically set certain Page Builder options.
 * `'container'`       A valid HTML container type.
 * `'container_class'` The container class
 * `'post_types'`      A post type name as a string or array of post types
-* `'hide_options'`    True to hide options that have been set, `disabled` to display them as uneditable fields
+* `'hide_options'`    True to hide options that have been set, `disabled` to display them as uneditable fields. `hide_options` is `true` by default.
 
 **Example**
 ```php
