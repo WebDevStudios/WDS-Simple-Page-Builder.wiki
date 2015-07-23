@@ -127,13 +127,13 @@ Function to programmatically set certain Page Builder options.
 
 **$args** An array of arguments matching Page Builder settings in the options table.
 
-`'parts_dir'`       The directory that template parts are saved in
-`'parts_prefix'`    The template part prefix being used
-`'use_wrap'`        `'on'` to use the container wrap, empty string to omit.
-`'container'`       A valid HTML container type.
-`'container_class'` The container class
-`'post_types'`      A post type name as a string or array of post types
-`'hide_options'`    True to hide options that have been set, `disabled` to display them as uneditable fields
+* `'parts_dir'`       The directory that template parts are saved in
+* `'parts_prefix'`    The template part prefix being used
+* `'use_wrap'`        `'on'` to use the container wrap, empty string to omit.
+* `'container'`       A valid HTML container type.
+* `'container_class'` The container class
+* `'post_types'`      A post type name as a string or array of post types
+* `'hide_options'`    True to hide options that have been set, `disabled` to display them as uneditable fields
 
 **Example**
 ```php
