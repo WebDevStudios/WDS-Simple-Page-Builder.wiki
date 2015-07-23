@@ -3,7 +3,7 @@
 **$layout_name** is required and is a unique name for the layout like you'd give any named layout.
 
 **$parts_array** is required and is an array of template parts to load into this layout. The parts are identified by their "slug" (e.g. the template filename with the prefix (part- or whatever your prefix is set to on the Options page) and the filename (.php) omitted.
-
+
 **$user_editable** is an optional, boolean value that determines where the layout will be saved. If set to true, the layout gets added to the Page Builder Options page under Saved Layouts. After it's initially registered, the user can edit it normally. If set to false (or omitted), it's a hard-coded array of templates defined in the register_page_builder_layout function. If that array of templates changes but the name stays the same (e.g. you changed which template parts were registered to that specific named layout), the previous layout will be overwritten by the new, updated layout.
 
 See [Registering Layouts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Registering-Layouts) for more documentation and examples.
@@ -120,3 +120,36 @@ Helper function to display page builder with a full wrap.
 
 Since 1.5  
 Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L272-L294)
+
+####`wds_register_page_builder_options( $args = array() )`
+
+Function to programmatically set certain Page Builder options.
+
+**$args** An array of arguments matching Page Builder settings in the options table.
+
+`'parts_dir'`       The directory that template parts are saved in
+`'parts_prefix'`    The template part prefix being used
+`'use_wrap'`        `'on'` to use the container wrap, empty string to omit.
+`'container'`       A valid HTML container type.
+`'container_class'` The container class
+`'post_types'`      A post type name as a string or array of post types
+`'hide_options'`    True to hide options that have been set, `disabled` to display them as uneditable fields
+
+**Example**
+```php
+function this_register_options() {
+	wds_register_page_builder_options( array(
+		'hide_options' => 'disabled', // this is required to actually hide the options from the options page
+		'parts_dir' => 'pagebuilder',
+		'parts_prefix' => 'thepart',
+		'use_wrap' => 'on', // on is TRUE
+		'container' => 'div',
+		'container_class' => 'template-part wrap',
+		'post_types' => array( 'post', 'page', 'car' ),
+	) );
+}
+add_action( 'init', 'this_register_options' );
+```
+
+Since 1.5  
+Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L293-L314)
