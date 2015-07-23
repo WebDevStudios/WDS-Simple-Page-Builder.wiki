@@ -139,7 +139,7 @@ Function to programmatically set certain Page Builder options.
 ```php
 function this_register_options() {
 	wds_register_page_builder_options( array(
-		'hide_options' => 'disabled', // this is required to actually hide the options from the options page
+		'hide_options'    => 'disabled', // this is required to actually hide the options from the options page
 		'parts_dir'       => 'pagebuilder',
 		'parts_prefix'    => 'thepart',
 		'use_wrap'        => 'on', // on is TRUE
