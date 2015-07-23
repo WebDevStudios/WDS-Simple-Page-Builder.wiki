@@ -13,6 +13,7 @@
 * [Registering Layouts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Registering-Layouts)
 * [Building Template Parts for Page Builder](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Building-Template-Parts-for-Page-Builder)
 * [Adding Theme Support](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Adding-Theme-Support)
+* [Load Javascript Files Conditionally](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Conditionally-load-javascript-based-on-whether-a-template-part-is-in-use)
 * [Template Tags](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Template-Tags)
 * [Hooks](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Hooks)
 * [Example `single.php`](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Example-single.php)
