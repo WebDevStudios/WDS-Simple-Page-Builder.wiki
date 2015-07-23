@@ -140,12 +140,12 @@ Function to programmatically set certain Page Builder options.
 function this_register_options() {
 	wds_register_page_builder_options( array(
 		'hide_options' => 'disabled', // this is required to actually hide the options from the options page
-		'parts_dir' => 'pagebuilder',
-		'parts_prefix' => 'thepart',
-		'use_wrap' => 'on', // on is TRUE
-		'container' => 'div',
+		'parts_dir'       => 'pagebuilder',
+		'parts_prefix'    => 'thepart',
+		'use_wrap'        => 'on', // on is TRUE
+		'container'       => 'div',
 		'container_class' => 'template-part wrap',
-		'post_types' => array( 'post', 'page', 'car' ),
+		'post_types'      => array( 'post', 'page', 'car' ),
 	) );
 }
 add_action( 'init', 'this_register_options' );
