@@ -26,3 +26,5 @@ Let's say we have a template part that required [jquery-flipster](https://github
 In the example above, we're looking for a template part named `part-coverflow.php`. The `load_flipster` function is hooked to the `wds_page_builder_after_load_parts` action which, as the name implies, fires after all the template parts have loaded. We load an array of those loaded template parts into a variable with `get_page_builder_parts` and then check the array for the part we are looking for. If it's there, we're enqueuing our flipster javascript file in the footer. 
 
 :boom: Easy-peasy.
+
+Now, you could always add a `wp_enqueue_script` inside the template part if you wanted to. Besides being kind of ugly, this means that code lives in the theme. Using the method described above, you can leave the theme out of it, and do it all inside a plugin -- whichever plugin is actually loading the javascript you're enqueuing.
