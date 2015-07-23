@@ -114,8 +114,8 @@ Helper function to display page builder with a full wrap.
 
 **Note**, this should be used only if the option to use a wrapper is _disabled_, otherwise, you'll get the page builder contents twice.
 
-**$container** Optional. Unique container html element or use the default
-**$class**     Optional. Unique class to pass to the wrapper -- this is the only way to change the container classes without a filter.
+**$container** Optional. Unique container html element or use the default  
+**$class**     Optional. Unique class to pass to the wrapper -- this is the only way to change the container classes without a filter.  
 **$layout**    Optional. The specific layout name to load, or the default.
 
 Since 1.5  
