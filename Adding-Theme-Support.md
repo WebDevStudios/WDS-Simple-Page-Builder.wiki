@@ -25,3 +25,7 @@ function wds_setup_theme() {
 }
 add_action( 'after_setup_theme', 'wds_setup_theme' );
 ```
+
+####Note
+
+Because we're registering settings, and because the function(s) are triggered late (`after_setup_theme`), it may require a few refreshes for your changes to show up when you register them this way. Likewise, it might take a few refreshes if you change the settings later on. Passing `disabled` to the `hide_options` parameter (instead of passing `true` or leaving it blank) is helpful to see what the saved settings are currently. If you no longer need to display the settings you can remove that parameter or pass `true` to `hide_options`.
