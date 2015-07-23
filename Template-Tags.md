@@ -153,3 +153,39 @@ add_action( 'init', 'this_register_options' );
 
 Since 1.5  
 Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L293-L314)
+
+####`wds_page_builder_theme_support( $args = array() )`
+
+Helper function to add Page Builder theme support.
+
+Because theme features are all hard-coded, we can't pass arguments directly to add_theme_supports (at least, not that I'm aware of...). This helper function MUST be used in combination with `add_theme_support( 'wds-simple-page-builder' )` in order to pass the correct values to the Page Builder options.
+
+**$args** An array of arguments matching Page Builder settings in the options table.
+
+* `'parts_dir'`       The directory that template parts are saved in
+* `'parts_prefix'`    The template part prefix being used
+* `'use_wrap'`        `'on'` to use the container wrap, empty string to omit.
+* `'container'`       A valid HTML container type.
+* `'container_class'` The container class
+* `'post_types'`      A post type name as a string or array of post types
+* `'hide_options'`    True to hide options that have been set, `disabled` to display them as uneditable fields. `hide_options` is `true` by default.
+
+**Example**
+```php
+function wds_setup_theme() {
+    add_theme_support( 'wds-simple-page-builder' );
+    wds_page_builder_theme_support( array(
+        'hide_options'    => 'disabled',          // set to true to hide them completely
+        'parts_dir'       => 'pagebuilder',       // directory the template parts are saved in
+        'parts_prefix'    => 'part',              // the template part prefix, e.g. part-template.php
+        'use_wrap'        => 'on',                // Whether to use a wrapper container. 'on' is TRUE
+        'container'       => 'section',           // HTML container for Page Builder template parts
+        'container_class' => 'pagebuilder-part',  // can use multiple classes, separated by a space
+        'post_types'      => array( 'page', ),    // add any other supported post types here
+    ) );
+}
+add_action( 'after_setup_theme', 'wds_setup_theme' );
+```
+
+Since 1.5  
+Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L316-L342)
