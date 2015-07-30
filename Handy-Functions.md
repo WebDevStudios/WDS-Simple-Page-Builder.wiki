@@ -224,3 +224,19 @@ register_page_builder_area( 'hero-archive', array(
 
 Since 1.6  
 Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php)
+
+
+####`wds_page_builder_area( $area = '', $post_id = 0 )`
+
+The function to load a specific page builder "area"
+
+**$area**    Which area to load. If no page builder area is found, will look for a saved layout with the same name.  
+**$post_id** Optional. The post id. If no post ID is passed, and we're on a singular page, `get_the_ID` is used to try to get the post ID for the currently queried post.
+
+**Example**
+```
+<?php wds_page_builder_area( 'test-layout' ); ?>
+```
+
+Since 1.6  
+Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php)
