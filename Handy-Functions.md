@@ -195,20 +195,25 @@ Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page
 
 Function to register a new page builder "area"
 
-**$name**      The area name
+**$name**      The area name  
 **$templates** You can define the templates that go in this area the same way you would with `register_page_builder_layout`
 
 **Examples**
-`
+
+```php
 // registers a Page Builder area named 'hero' with templates configured on the singular edit page
 register_page_builder_area( 'hero' );
-`
+```
 
-`
+
+```php
 // registers a Page Builder area named 'hero-archive'. Templates do not display on any singular edit page, area is uneditable and only uses the parts that have been registered
 register_page_builder_area( 'hero-archive', array(
      'other-articles',
      'instagram',
      'join-now'
 ) );
-`
+```
+
+Since 1.6  
+Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php)
