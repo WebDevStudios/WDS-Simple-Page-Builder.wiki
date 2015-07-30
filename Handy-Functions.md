@@ -240,3 +240,25 @@ The function to load a specific page builder "area"
 
 Since 1.6  
 Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php)
+
+
+####`get_page_builder_areas()`
+
+Gets an array of all the page builder areas.  
+Returns false if there are no areas or an array of layouts if there's more than one.
+
+Used by `get_page_builder_area`.
+
+Since 1.6  
+Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php)
+
+
+####`get_page_builder_area( $area = '', $post_id = 0 )`
+
+Function that can be used to return a specific page builder area.
+
+**$area**    The area by slug/name.  
+**$post_id** Optional. The post id. If none is passed, we will try to get one if it's necessary (e.g. we're on a singular page).
+
+Since 1.6  
+Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php)
