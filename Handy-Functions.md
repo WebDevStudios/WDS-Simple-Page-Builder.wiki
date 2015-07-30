@@ -201,13 +201,20 @@ Function to register a new page builder "area"
 **Examples**
 
 ```php
-// registers a Page Builder area named 'hero' with templates configured on the singular edit page
+/**
+ * registers a Page Builder area named 'hero' with templates 
+ * configured on the singular edit page
+ */
 register_page_builder_area( 'hero' );
 ```
 
 
 ```php
-// registers a Page Builder area named 'hero-archive'. Templates do not display on any singular edit page, area is uneditable and only uses the parts that have been registered
+/**
+ * registers a Page Builder area named 'hero-archive'. Templates 
+ * do not display on any singular edit page, area is uneditable 
+ * and only uses the parts that have been registered
+ */
 register_page_builder_area( 'hero-archive', array(
      'other-articles',
      'instagram',
