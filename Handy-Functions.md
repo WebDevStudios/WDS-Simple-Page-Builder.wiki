@@ -1,3 +1,21 @@
+**Table of Contents**  
+* [register_page_builder_layout](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#register_page_builder_layout-layout_name---parts_array--array-user_editable--false-)
+* [unregister_page_builder_layout](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#unregister_page_builder_layout-layout_name---)
+* [wds_page_builder_load_parts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_load_parts-parts---)
+* [wds_page_builder_load_part](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_load_part-part---)
+* [page_builder_class](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#page_builder_class-class---)
+* [get_page_builder_class](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_page_builder_class-class---)
+* [get_page_builder_parts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_page_builder_parts)
+* [wds_page_builder_wrap](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_wrap-container---class---layout---)
+* [wds_register_page_builder_options](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_register_page_builder_options-args--array-)
+* [wds_page_builder_theme_support](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_theme_support-args--array-)
+* [register_page_builder_area](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#register_page_builder_area-name---templates--array-)
+* [wds_page_builder_area](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_area-area---post_id--0-)
+* [get_page_builder_areas](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_page_builder_areas)
+* [get_page_builder_area](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_page_builder_area-area---post_id--0-)
+
+***
+
 #### `register_page_builder_layout( $layout_name = '', $parts_array = array(), $user_editable = false )`
 
 **$layout_name** is required and is a unique name for the layout like you'd give any named layout.
