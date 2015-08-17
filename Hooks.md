@@ -80,3 +80,10 @@ Note, there's no filter for what the closing markup would look like, so if the c
 
 Since 1.5  
 Source: [inc/functions.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/functions.php#L271)
+
+####`wds_page_builder_set_part`
+Filter to change the part slug of a part. 
+Could be used to allow multiple instances of the same part to be loaded on a page.
+
+Since 1.6  
+Source [inc/functions.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/develop/inc/functions.php)
