@@ -27,3 +27,5 @@ Example Template Stack Function:
         return '/srv/www/yoursite/wp-content/plugins/WDS-spb-register-template-parts/parts/';
     }
     spb_register_template_stack( 'my_plugin_get_template_part_dir', 10 );
+
+* note: the callback function needs to be located outside of a class to be available.
