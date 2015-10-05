@@ -28,9 +28,9 @@ Example Template Stack Function:
     }
     spb_register_template_stack( 'my_plugin_get_template_part_dir', 10 );
 
+* note: the callback function needs to be located outside of a class to be available.
+
 ## Example Plugin
 
 This example plugin loads two template parts into page builder.
 [https://github.com/modemlooper/WDS-Simple-Page-Builder-Register-Template-Parts](https://github.com/modemlooper/WDS-Simple-Page-Builder-Register-Template-Parts)
-
-* note: the callback function needs to be located outside of a class to be available.
