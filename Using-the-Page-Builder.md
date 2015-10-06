@@ -20,7 +20,7 @@ If you're building a theme for yourself or a client, there are a few things you 
 
 1. [Set up the options](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Options#main-options) (or leave them at the defaults and build accordingly). It's probably best on client projects to make sure the options are left for them in a way that is already set up to work immediately when you hand off the project (if possible).
 2. [Add the Page Builder `do_action` into your template files](#adding-the-do_action). This is required. This is the only thing telling WordPress to load the template parts with Page Builder.
-3. [Build your template parts](#).  Make sure you're building the ones you want available to use by Page Builder in the directory and with the prefix defined in the [options](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Options#main-options).
+3. [Build your template parts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Building-Template-Parts-for-Page-Builder).  Make sure you're building the ones you want available to use by Page Builder in the directory and with the prefix defined in the [options](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Options#main-options).
 
 #### Adding the `do_action`
 
