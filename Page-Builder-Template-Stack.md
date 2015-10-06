@@ -15,6 +15,7 @@ Example Loader Function:
 
     function my_load_func() {
         require_once( plugin_dir_path( __FILE__ ) . 'inc/pagebuilder.php' );
+    }
     add_action( 'spb_init', 'my_load_func' );
 
 ## Registering Page Builder Template Location
