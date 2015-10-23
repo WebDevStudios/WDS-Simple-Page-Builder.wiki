@@ -266,3 +266,20 @@ Since 1.6
 Get all the template files in the page builder template stack.
 
 See [Page Builder Template Stack](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Template-Stack)
+
+### `has_page_builder_part( $template = null )`
+Since 1.6
+
+Check if a page has a specific page builder part.
+
+**$template** The template we're looking for.
+
+#### `is_page_builder_page()`
+Since 1.6
+
+Checks if this is a page that has page builder templates assigned to it.
+
+#### `get_page_builder_part_files()`
+Since 1.6
+
+Get all the page builder part files across all Pagebuilder-based plugins/themes.
