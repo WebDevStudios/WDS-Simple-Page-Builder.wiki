@@ -1,3 +1,8 @@
+> # Deprecated Functions
+>
+> Layouts have been refactored in **1.6**. Registering and using layouts are done inside the plugin and layouts are now a post type. This page is here for historical accuracy but should not be used for creating layouts.
+> See [Deprecated Functions](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Deprecated-Functions)
+
 # Using Saved Layouts
 
 There are two ways that saved layouts can be used, default layouts for a post type (or post types) and named layouts that are called directly in the theme template via the `do_action`. 
