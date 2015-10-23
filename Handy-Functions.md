@@ -247,3 +247,13 @@ Return the last saved layout for a given area and post type.
 
 **$area**      The pagebuilder area to query by.  
 **$post_type** The post type of the post displaying the area.
+
+#### `spb_register_template_stack( $location_callback = '', $priority = 10 )`
+Since 1.6
+
+Register a template parts folder to the Page Builder template stack.
+
+**$location_callback** Callback function that registers the folder in the template stack.
+**$priority**          Priority for registering the folder.
+
+See [Page Builder Template Stack](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Template-Stack)
