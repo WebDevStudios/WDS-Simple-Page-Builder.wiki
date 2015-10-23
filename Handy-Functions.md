@@ -17,6 +17,9 @@
 * [get_saved_page_builder_layout](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_saved_page_builder_layout-area---post_type---)
 * [spb_register_template_stack](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#spb_register_template_stack-location_callback---priority--10-)
 * [spb_get_template_stack](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#spb_get_template_stack)
+* [has_page_builder_part](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#has_page_builder_part-template--null-
+* [is_page_builder_page](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#is_page_builder_page)
+* [get_page_builder_part_files](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_page_builder_part_files)
 
 ***
 
