@@ -205,3 +205,19 @@ Grabs the value of specific meta keys for specific template parts.
   	</div><!-- .content-area -->
  </article><!-- #post-## -->
 ```
+
+#### `wds_page_builder_get_option( $key = '', $default = false )`
+Since 0.1
+
+Wrapper function around WDS_Page_Builder_Options::get()
+
+**$key**     Options array key.
+**$default** A default value for the option.
+
+#### `wds_page_builder_container()`
+
+Helper function to return the main page builder container element
+
+#### `wds_page_builder_container_class()`
+
+Helper function to return the main page builder container class
