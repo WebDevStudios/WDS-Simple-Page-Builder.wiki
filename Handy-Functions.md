@@ -13,6 +13,7 @@
 * [wds_page_builder_container](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_container)
 * [wds_page_builder_container_class](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_container_class)
 * [wds_page_builder_get_parts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_get_parts)
+* [get_saved_page_builder_layout_by_slug](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_saved_page_builder_layout_by_slug-layout_name---)
 
 ***
 
