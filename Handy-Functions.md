@@ -12,6 +12,7 @@
 * [wds_page_builder_get_option](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_get_option-key---default--false-)
 * [wds_page_builder_container](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_container)
 * [wds_page_builder_container_class](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_container_class)
+* [wds_page_builder_get_parts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_get_parts)
 
 ***
 
@@ -224,3 +225,7 @@ Helper function to return the main page builder container element
 #### `wds_page_builder_container_class()`
 
 Helper function to return the main page builder container class
+
+####`wds_page_builder_get_parts()`
+
+Get a list of the template parts in the current theme, return them in an array.
