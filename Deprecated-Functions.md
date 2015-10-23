@@ -23,3 +23,8 @@ Since 1.6 layouts are a post type. Most of this function has to do with the pre-
 **Use instead:** `wds_page_builder_area( $area, $post_id )`
 
 We're no longer loading all the parts in one place, parts are saved to areas, so use wds_page_builder_area instead.
+
+####`wds_page_builder_wrap( $container = '', $class = '', $layout = '' )`
+
+**Deprecated in:** 1.6  
+**Use instead:** N/A, support for adding container and class is planned for `wds_page_builder_area`. See [#56](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/issues/56)
