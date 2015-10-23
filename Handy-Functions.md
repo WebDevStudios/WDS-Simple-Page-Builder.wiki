@@ -7,6 +7,7 @@
 * [wds_page_builder_area](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_area-area---post_id--0-)
 * [get_page_builder_areas](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_page_builder_areas)
 * [get_page_builder_area](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_page_builder_area-area---post_id--0-)
+* [wds_page_builder_get_this_part_data](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_get_this_part_data-meta_key-)
 
 ***
 
