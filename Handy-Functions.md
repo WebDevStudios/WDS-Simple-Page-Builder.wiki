@@ -226,6 +226,22 @@ Helper function to return the main page builder container element
 
 Helper function to return the main page builder container class
 
-####`wds_page_builder_get_parts()`
+#### `wds_page_builder_get_parts()`
 
 Get a list of the template parts in the current theme, return them in an array.
+
+#### `get_saved_page_builder_layout_by_slug( $layout_name = '' )`
+Since 1.6
+
+Return a saved layout object by its slug.  
+Note: This only works with layouts created after 1.6.
+
+**$layout_name** The post slug of the pagebuilder layout.
+
+#### `get_saved_page_builder_layout( $area = '', $post_type = '' )`
+Since 1.6
+
+Return the last saved layout for a given area and post type.
+
+**$area**      The pagebuilder area to query by.
+**$post_type** The post type of the post displaying the area.
