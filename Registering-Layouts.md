@@ -1,3 +1,11 @@
+> # Deprecated Functions
+>
+> Layouts have been refactored in **1.6**. Registering and using layouts are done inside the plugin and layouts are now a post type. This page is here for historical accuracy but should not be used for creating layouts.
+> See [Deprecated Functions](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Deprecated-Functions)
+
+
+***
+
 # Registering New, Static Layouts or User-Editable Layouts Programmatically
 
 Simple Page builder allows you to register new layouts and either allow them to be edited by the user after they are initially set up, or not -- only using a static list of templates that you define.
