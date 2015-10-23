@@ -14,6 +14,7 @@
 * [wds_page_builder_container_class](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_container_class)
 * [wds_page_builder_get_parts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_get_parts)
 * [get_saved_page_builder_layout_by_slug](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_saved_page_builder_layout_by_slug-layout_name---)
+* [get_saved_page_builder_layout](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_saved_page_builder_layout-area---post_type---)
 
 ***
 
@@ -196,8 +197,8 @@ Since 1.6
 
 Grabs the value of specific meta keys for specific template parts.
 
-**$part**          The template part slug or index/slug array.
-**$meta_key**      The meta to find the value of.
+**$part**          The template part slug or index/slug array.  
+**$meta_key**      The meta to find the value of.  
 **$post_id**       The Post ID to retrieve the data for (optional).
 
 **Example**
@@ -216,7 +217,7 @@ Since 0.1
 
 Wrapper function around WDS_Page_Builder_Options::get()
 
-**$key**     Options array key.
+**$key**     Options array key.  
 **$default** A default value for the option.
 
 #### `wds_page_builder_container()`
@@ -244,5 +245,5 @@ Since 1.6
 
 Return the last saved layout for a given area and post type.
 
-**$area**      The pagebuilder area to query by.
+**$area**      The pagebuilder area to query by.  
 **$post_type** The post type of the post displaying the area.
