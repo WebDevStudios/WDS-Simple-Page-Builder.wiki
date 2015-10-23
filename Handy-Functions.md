@@ -1,6 +1,5 @@
 **Table of Contents**  
 * [wds_page_builder_load_part](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_load_part-part---)
-* [page_builder_class](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#page_builder_class-class---)
 * [get_page_builder_class](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_page_builder_class-class---)
 * [get_page_builder_parts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_page_builder_parts)
 * [wds_register_page_builder_options](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_register_page_builder_options-args--array-)
@@ -26,23 +25,6 @@ Load a specific template part by its slug. Functions similar to `get_template_pa
 This will load a template part named `part-comments.php`.
 
 Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L114-L127)
-
-####`page_builder_class( $class = '' )`
-
-Display the classes for the template part wrapper.
-
-**$class** One or more classes to add to the class list
-
-**Example**
-
-```html
-<div <?php page_builder_class( 'my-new-class' ); ?>>
-     <!-- do stuff -->
-</div>
-```
-
-Since 1.5  
-Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php##L206-L215)
 
 ####`get_page_builder_class( $class = '' )`
 
