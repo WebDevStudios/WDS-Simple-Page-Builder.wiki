@@ -21,11 +21,10 @@ Load a specific template part by its slug. Functions similar to `get_template_pa
 ```php
 <?php wds_page_builder_load_part( 'comments' ); ?>
 ```
-This will load a template part named `part-comments.php`.
-
-Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L114-L127)
+This will load a template part named `comments.php`.
 
 ####`get_page_builder_parts()`
+Since 1.5  
 
 Gets an array of page builder parts.
 
@@ -40,10 +39,8 @@ function get_template_parts() {
 add_action( 'wds_page_builder_after_load_parts', 'get_template_parts' );
 ```
 
-Since 1.5  
-Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L252-L263)
-
 ####`wds_register_page_builder_options( $args = array() )`
+Since 1.5  
 
 Function to programmatically set certain Page Builder options.
 
@@ -73,10 +70,8 @@ function this_register_options() {
 add_action( 'init', 'this_register_options' );
 ```
 
-Since 1.5  
-Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L293-L314)
-
 ####`wds_page_builder_theme_support( $args = array() )`
+Since 1.5  
 
 Helper function to add Page Builder theme support.
 
@@ -109,11 +104,8 @@ function wds_setup_theme() {
 add_action( 'after_setup_theme', 'wds_setup_theme' );
 ```
 
-Since 1.5  
-Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L316-L342)
-
-
 ####`register_page_builder_area( $name = '', $templates = array() )`
+Since 1.6
 
 Function to register a new page builder "area"
 
@@ -130,7 +122,6 @@ Function to register a new page builder "area"
 register_page_builder_area( 'hero' );
 ```
 
-
 ```php
 /**
  * registers a Page Builder area named 'hero-archive'. Templates 
@@ -142,13 +133,10 @@ register_page_builder_area( 'hero-archive', array(
      'instagram',
      'join-now'
 ) );
-```
-
-Since 1.6  
-Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php)
-
+```  
 
 ####`wds_page_builder_area( $area = '', $post_id = 0 )`
+Since 1.6
 
 The function to load a specific page builder "area"
 
@@ -160,27 +148,38 @@ The function to load a specific page builder "area"
 <?php wds_page_builder_area( 'test-layout' ); ?>
 ```
 
-Since 1.6  
-Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php)
-
-
 ####`get_page_builder_areas()`
+Since 1.6
 
 Gets an array of all the page builder areas.  
 Returns false if there are no areas or an array of layouts if there's more than one.
 
 Used by `get_page_builder_area`.
 
-Since 1.6  
-Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php)
-
 
 ####`get_page_builder_area( $area = '', $post_id = 0 )`
+Since 1.6  
 
 Function that can be used to return a specific page builder area.
 
 **$area**    The area by slug/name.  
 **$post_id** Optional. The post id. If none is passed, we will try to get one if it's necessary (e.g. we're on a singular page).
 
+#### `wds_page_builder_get_this_part_data( $meta_key )`
+
+Grabs the value of the current template part's meta key.
 Since 1.6  
-Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php)
+
+**$meta_key**  Required. The meta key to find the value of.
+
+**Example**
+
+```php
+$slides = wds_page_builder_get_this_part_data( 'coverflow_slide' );
+
+if ( $slides ) {
+     foreach ( $slides as $slide ) {
+          // Do stuff.
+     }
+}
+```
