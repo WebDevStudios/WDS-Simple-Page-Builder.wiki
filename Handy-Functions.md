@@ -16,6 +16,7 @@
 * [get_saved_page_builder_layout_by_slug](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_saved_page_builder_layout_by_slug-layout_name---)
 * [get_saved_page_builder_layout](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_saved_page_builder_layout-area---post_type---)
 * [spb_register_template_stack](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#spb_register_template_stack-location_callback---priority--10-)
+* [spb_get_template_stack](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#spb_get_template_stack)
 
 ***
 
@@ -256,5 +257,12 @@ Register a template parts folder to the Page Builder template stack.
 
 **$location_callback** Callback function that registers the folder in the template stack.
 **$priority**          Priority for registering the folder.
+
+See [Page Builder Template Stack](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Template-Stack)
+
+#### `spb_get_template_stack()`
+Since 1.6
+
+Get all the template files in the page builder template stack.
 
 See [Page Builder Template Stack](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Template-Stack)
