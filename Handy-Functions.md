@@ -3,7 +3,6 @@
 * [page_builder_class](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#page_builder_class-class---)
 * [get_page_builder_class](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_page_builder_class-class---)
 * [get_page_builder_parts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_page_builder_parts)
-* [wds_page_builder_wrap](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_wrap-container---class---layout---)
 * [wds_register_page_builder_options](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_register_page_builder_options-args--array-)
 * [wds_page_builder_theme_support](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_theme_support-args--array-)
 * [register_page_builder_area](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#register_page_builder_area-name---templates--array-)
@@ -78,19 +77,6 @@ add_action( 'wds_page_builder_after_load_parts', 'get_template_parts' );
 
 Since 1.5  
 Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L252-L263)
-
-####`wds_page_builder_wrap( $container = '', $class = '', $layout = '' )`
-
-Helper function to display page builder with a full wrap.
-
-**Note**, this should be used only if the option to use a wrapper is _disabled_, otherwise, you'll get the page builder contents twice.
-
-**$container** Optional. Unique container html element or use the default  
-**$class**     Optional. Unique class to pass to the wrapper -- this is the only way to change the container classes without a filter.  
-**$layout**    Optional. The specific layout name to load, or the default.
-
-Since 1.5  
-Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L272-L294)
 
 ####`wds_register_page_builder_options( $args = array() )`
 
