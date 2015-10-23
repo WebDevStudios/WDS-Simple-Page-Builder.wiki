@@ -1,6 +1,4 @@
 **Table of Contents**  
-* [register_page_builder_layout](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#register_page_builder_layout-layout_name---parts_array--array-user_editable--false-)
-* [unregister_page_builder_layout](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#unregister_page_builder_layout-layout_name---)
 * [wds_page_builder_load_parts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_load_parts-parts---)
 * [wds_page_builder_load_part](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_load_part-part---)
 * [page_builder_class](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#page_builder_class-class---)
@@ -15,26 +13,6 @@
 * [get_page_builder_area](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_page_builder_area-area---post_id--0-)
 
 ***
-
-#### `register_page_builder_layout( $layout_name = '', $parts_array = array(), $user_editable = false )`
-
-**$layout_name** is required and is a unique name for the layout like you'd give any named layout.
-
-**$parts_array** is required and is an array of template parts to load into this layout. The parts are identified by their "slug" (e.g. the template filename with the prefix (part- or whatever your prefix is set to on the Options page) and the filename (.php) omitted.
-
-**$user_editable** is an optional, boolean value that determines where the layout will be saved. If set to true, the layout gets added to the Page Builder Options page under Saved Layouts. After it's initially registered, the user can edit it normally. If set to false (or omitted), it's a hard-coded array of templates defined in the register_page_builder_layout function. If that array of templates changes but the name stays the same (e.g. you changed which template parts were registered to that specific named layout), the previous layout will be overwritten by the new, updated layout.
-
-See [Registering Layouts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Registering-Layouts) for more documentation and examples.
-
-Source: [inc/template-tags](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L3-L91)
-
-#### `unregister_page_builder_layout( $layout_name = '' )`
-
-Delete a saved layout. If `all` is passed, delete all the saved layouts.
-
-**$layout_name** is required and is the unique name for the layout you want to remove. Pass `all` to delete all saved layouts.
-
-Source: [inc/template-tags](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L93-L1000)
 
 #### `wds_page_builder_load_parts( $parts = '' )`
 
