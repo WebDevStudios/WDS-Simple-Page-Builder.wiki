@@ -16,3 +16,10 @@ The functions on this page are deprecated and their alternatives should be used 
 **Use instead:** `get_saved_page_builder_layout_by_slug( $layout_slug )` or `get_saved_page_builder_layout( $area, $post_type )`
 
 Since 1.6 layouts are a post type. Most of this function has to do with the pre-1.6 layouts when they were saved in the options table. Use get_saved_page_builder_layout_by_slug or get_saved_page_builder_layout instead.
+
+#### `wds_page_builder_load_parts( $parts = '' )`
+
+**Deprecated in:** 1.6  
+**Use instead:** `wds_page_builder_area( $area, $post_id )`
+
+We're no longer loading all the parts in one place, parts are saved to areas, so use wds_page_builder_area instead.
