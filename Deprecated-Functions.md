@@ -12,7 +12,7 @@ The functions on this page are deprecated and their alternatives should be used 
 
 #### `saved_page_builder_layout_exists( $layout_name = '', $editable = true )`
 
-**Deprecated in:** 1.6
+**Deprecated in:** 1.6  
 **Use instead:** `get_saved_page_builder_layout_by_slug( $layout_slug )` or `get_saved_page_builder_layout( $area, $post_type )`
 
 Since 1.6 layouts are a post type. Most of this function has to do with the pre-1.6 layouts when they were saved in the options table. Use get_saved_page_builder_layout_by_slug or get_saved_page_builder_layout instead.
