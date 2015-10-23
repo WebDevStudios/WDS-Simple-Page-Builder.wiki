@@ -184,3 +184,23 @@ if ( $slides ) {
      }
 }
 ```
+
+#### `wds_page_builder_get_part_data( $part, $meta_key, $post_id = 0 )`
+Since 1.6
+
+Grabs the value of specific meta keys for specific template parts.
+
+**$part**          The template part slug or index/slug array.
+**$meta_key**      The meta to find the value of.
+**$post_id**       The Post ID to retrieve the data for (optional).
+
+**Example**
+
+```php
+ <article id="post-<?php the_ID(); ?>" <?php post_class( 'hero-grid-card trending-item' ); ?>  style="background: url('<?php echo esc_url( wds_page_builder_get_part_data( 'hero-cards', 'hero_custom_content_image' ) ); ?>') no-repeat center center; background-size: cover;">
+ 	<div class="content-area">
+ 		<h2 class="title"><?php echo esc_html( wds_page_builder_get_part_data( 'hero-cards', 'hero_custom_content_title' ) ); ?></h2>
+ 		<a class="read-more alt" href="<?php echo esc_url( wds_page_builder_get_part_data( 'hero-cards', 'hero_custom_content_url' ) ); ?>"><?php echo esc_html( wds_page_builder_get_part_data( 'hero-cards', 'hero_custom_content_button_text' ) ); ?></a>
+  	</div><!-- .content-area -->
+ </article><!-- #post-## -->
+```
