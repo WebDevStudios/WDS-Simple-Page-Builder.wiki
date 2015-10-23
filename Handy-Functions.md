@@ -1,5 +1,4 @@
 **Table of Contents**  
-* [wds_page_builder_load_parts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_load_parts-parts---)
 * [wds_page_builder_load_part](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_load_part-part---)
 * [page_builder_class](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#page_builder_class-class---)
 * [get_page_builder_class](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_page_builder_class-class---)
@@ -13,30 +12,6 @@
 * [get_page_builder_area](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_page_builder_area-area---post_id--0-)
 
 ***
-
-#### `wds_page_builder_load_parts( $parts = '' )`
-
-Load an array of template parts (by slug). If a string is passed, it can be used as a wrapper for the wds_page_builder_load_parts action.
-
-**$parts** (Optional) A specific layout or an array of parts to display
-
-**Examples**  
-```php
-<?php wds_page_builder_load_parts( 'test-layout-2' ); ?>
-```
-
-This will do the same thing as `do_action( 'wds_page_builder_load_parts', 'test-layout-2' )`.
-
-```php
-<?php wds_page_builder_load_parts( array(
-     'instagram',
-     'author-bio',
-     'related-posts',
-) ); ?>
-```
-This will explicitly load the three named template parts by their slug.
-
-Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L93-L112)
 
 ####`wds_page_builder_load_part( $part = '' )`
 
