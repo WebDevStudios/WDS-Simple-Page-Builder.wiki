@@ -1,6 +1,5 @@
 **Table of Contents**  
 * [wds_page_builder_load_part](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_load_part-part---)
-* [get_page_builder_class](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_page_builder_class-class---)
 * [get_page_builder_parts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#get_page_builder_parts)
 * [wds_register_page_builder_options](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_register_page_builder_options-args--array-)
 * [wds_page_builder_theme_support](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_page_builder_theme_support-args--array-)
@@ -25,22 +24,6 @@ Load a specific template part by its slug. Functions similar to `get_template_pa
 This will load a template part named `part-comments.php`.
 
 Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L114-L127)
-
-####`get_page_builder_class( $class = '' )`
-
-Retrieve the class names for the template part as an array. Use `page_builder_class` if you want the classes to output in a div (or not as an array).
-
-Based on post_class, but we're not getting as much information as post_class. We just want to return a generic class, the current template part slug, and any custom class names that were passed to the function.
-
-**$class** One or more classes to add to the class list
-
-**Example**
-```php
-echo '<div class="' . join( ' ', get_page_builder_class( 'my-class' ) ) . '">';
-```
-
-Since 1.5  
-Source: [inc/template-tags.php](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/blob/master/inc/template-tags.php#L217-L250)
 
 ####`get_page_builder_parts()`
 
