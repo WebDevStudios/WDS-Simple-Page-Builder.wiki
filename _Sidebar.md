@@ -5,6 +5,7 @@
 * [Page Builder Options](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Options)
 * [Setting Single Post Layouts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Single-Post-Layouts)
 * [Setting Global Defaults](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Global-Defaults)
+* [Creating Saved Layouts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Creating-Saved-Layouts)
 
 **Developer**
 * [Getting Started (for Developers)](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Using-the-Page-Builder#for-developers)
