@@ -3,7 +3,7 @@
 **User**
 * [Getting Started](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Using-the-Page-Builder)
 * [Page Builder Options](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Options)
-* [Setting Layouts Individually](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Layouts-Individually)
+* [Setting Single Post Layouts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Single-Post-Layouts)
 * [Setting a Global Layout](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Layouts-Globally)
 
 **Developer**
