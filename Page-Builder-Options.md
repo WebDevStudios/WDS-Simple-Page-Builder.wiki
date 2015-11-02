@@ -19,7 +19,7 @@ These options control the core functionality of the Page Builder plugin.
 **Allowed Post Types** controls what post types will display the [Page Builder meta box](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Layouts-Individually). **Note:** Other post types can still support the Page Builder outside of those that are selected. This field is used to determine which post types you will be expecting to _specify template parts for individually_ as opposed to using [specific layouts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Saved-Layouts#creating-named-layouts) for certain post types or template files or [setting a default layout](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Saved-Layouts#creating-default-layouts) for all posts of a type.
 
 ### Global Template Parts
-(deprecated, see: [Setting Global Defaults](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Global-Defaults)
+(deprecated, see: [Setting Global Defaults](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Global-Defaults))
 
 The Global Template Parts section has been removed since 1.6. Use the [Global Area Defaults](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Global-Defaults) tab instead. 
 
