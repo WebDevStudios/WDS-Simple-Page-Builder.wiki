@@ -4,6 +4,8 @@ The **Saved Layouts** page shows you a list of all of the layouts you've created
 
 ![Saved Layouts](https://cldup.com/qewmUUmYBb-2000x2000.png)
 
+Creating layouts is simple. Click the Add New Layout button from the Saved Layouts page to get started.
+
 ![Add New Layout](https://cldup.com/8Vzafgg5a--3000x3000.png)
 
 * Documentation incomplete
