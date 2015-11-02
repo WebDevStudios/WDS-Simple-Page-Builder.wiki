@@ -12,7 +12,7 @@ You can click the "Add another template part" button to add another template par
 
 ### Important notes
 
-* The _individual_ Page Builder layout overrides any of the other layouts that might be set ([globally](#) or [saved layouts](#)).
+* The _individual_ Page Builder layout overrides any of the other layouts that might be set ([globally](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Global-Defaults) or [saved layouts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Creating-Saved-Layouts)).
 * The Page Builder meta box only appears when that post type has been allowed on the [Page Builder options page](#).
 
 ![Allowed Post Types](https://cldup.com/mv6rz-URZY-3000x3000.png)
