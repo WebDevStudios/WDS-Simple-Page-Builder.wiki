@@ -19,12 +19,9 @@ These options control the core functionality of the Page Builder plugin.
 **Allowed Post Types** controls what post types will display the [Page Builder meta box](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Layouts-Individually). **Note:** Other post types can still support the Page Builder outside of those that are selected. This field is used to determine which post types you will be expecting to _specify template parts for individually_ as opposed to using [specific layouts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Saved-Layouts#creating-named-layouts) for certain post types or template files or [setting a default layout](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Saved-Layouts#creating-default-layouts) for all posts of a type.
 
 ### Global Template Parts
+(deprecated, see: [Setting Global Defaults](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Global-Defaults)
 
-![Global Template Parts](https://cldup.com/4FkC2jTnfz-3000x3000.png)
-
-The Global Template Parts section is where you can define a default layout for anything set above in **Allowed Post Types** that doesn't have a layout assigned to it. If you wanted to use the page builder on all pages, but you didn't want to manually set the layout for each individual page, you could leave the individual Page Builder settings for that page alone, check the Pages box in Allowed Post Types, and set your default template parts layout here.
-
-[Setting Global Template Parts →](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Layouts-Globally)
+The Global Template Parts section has been removed since 1.6. Use the [Global Area Defaults](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Global-Defaults) tab instead. 
 
 ### Saved Layouts
 
