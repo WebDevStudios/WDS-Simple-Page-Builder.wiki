@@ -25,8 +25,7 @@ The Global Template Parts section has been removed since 1.6. Use the [Global Ar
 
 ### Saved Layouts
 
-![Saved Layouts](https://cldup.com/tF6Bt_ranc-3000x3000.png)
-
 Saved Layouts allow you to define custom layouts that can be used _specifically_ in your theme template file or as default layouts for posts of a post type.
 
-[Setting Saved Layouts →](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Saved-Layouts)
+![Add New Layout screen](https://camo.githubusercontent.com/253b11c06bf25df03484001a67eb6557c3bccbc8/68747470733a2f2f636c6475702e636f6d2f38567a6166676735612d2d3330303078333030302e706e67)
+[Setting Saved Layouts →](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Creating-Saved-Layouts)
