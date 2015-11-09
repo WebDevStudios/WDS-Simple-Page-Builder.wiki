@@ -30,7 +30,7 @@ get_header(); ?>
 
 		<?php endwhile; // end of the loop. ?>
 
-		<?php wds_page_builder_area( 'after_content' ); // Get a registered Page Builder area named "after_content". ?> ?>
+		<?php wds_page_builder_area( 'after_content' ); // Get a registered Page Builder area named "after_content". ?>
 
 	</div><!-- .wrap -->
 
