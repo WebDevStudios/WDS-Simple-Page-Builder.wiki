@@ -1,5 +1,3 @@
-### Example `single.php` using the `do_action` both _inside_ and _outside_ the Loop
-
 ```
 <?php
 /**
@@ -9,9 +7,13 @@
 
 get_header(); ?>
 
+    <?php wds_page_builder_area( 'hero' ); // Get a registered Page Builder area named "hero". ?>
+
 	<div class="wrap">
 
 		<?php while ( have_posts() ) : the_post(); ?>
+
+			<?php wds_page_builder_area( 'before_content' ); // Get a registered Page Builder area named "before_content". ?>
 
 			<div class="primary content-area">
 				<main id="main" class="site-main" role="main">
@@ -22,17 +24,14 @@ get_header(); ?>
 
 					<?php the_post_navigation(); ?>
 
-					<?php
-						/* load the page builder here for parts inside the loop */
-						do_action( 'wds_page_builder_load_parts', 'single-post' );
-					?>
+					<?php wds_page_builder_area(); // Get the default Page Builder Area. ?>
 
 				</main><!-- #main -->
 			</div><!-- .primary -->
 
 		<?php endwhile; // end of the loop. ?>
 
-		<?php do_action( 'wds_page_builder_load_parts' ); ?>
+		<?php wds_page_builder_area( 'after_content' ); // Get a registered Page Builder area named "after_content". ?> ?>
 
 	</div><!-- .wrap -->
 
