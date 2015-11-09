@@ -47,3 +47,5 @@ $content = wds_page_builder_get_this_part_data( 'wds_custom_content' );
 echo '<h1>' . esc_html( $title ) . '</h1>'; // Echoes the title.
 echo '<div class="wds-custom-content">' . wp_kses_post( $content ) . '</div>'; // Echoes the content.
 ```
+
+The code examples shown here are pulled from an actual project, the source code of which can be found [in this Gist](https://gist.github.com/jazzsequence/1f76733e8ae1ce5cfe0b).
