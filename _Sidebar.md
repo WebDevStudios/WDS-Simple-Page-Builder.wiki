@@ -10,6 +10,7 @@
 **Developer**
 * [Getting Started (for Developers)](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Using-the-Page-Builder#for-developers)
 * [Building Template Parts for Page Builder](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Building-Template-Parts-for-Page-Builder)
+* [Adding Custom Fields to Page Builder Parts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Adding-custom-fields-to-Page-Builder-template-parts)
 * [Adding Theme Support](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Adding-Theme-Support)
 * [Page Builder Areas](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Areas)
 * [Page Builder Template Stack](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Template-Stack)
