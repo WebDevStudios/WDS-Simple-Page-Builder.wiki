@@ -1,3 +1,5 @@
+> This document is outdated and needs to be updated. -- 11/16/2015
+
 * [Set a Standard](#set-a-standard)
 * [Wrapper classes](#wrapper-classes)
 * [Building the Template Parts](#building-the-template-parts)
