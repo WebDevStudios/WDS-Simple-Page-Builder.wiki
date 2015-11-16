@@ -4,7 +4,7 @@
 * [Global Template Parts](#global-template-parts)
 * [Saved Layouts](#saved-layouts)
 
-The Page Builder Options page is roughly broken up into three sections, the main options, Global Template Parts and Saved Layouts. [Example of full options page →](https://cloudup.com/cZmTKXQXvVk)
+The Page Builder Options page is roughly broken up into three sections, the main options, Global Template Parts and Saved Layouts.
 
 ### Main options
 
