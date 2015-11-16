@@ -10,7 +10,7 @@ These options control the core functionality of the Page Builder plugin.
 
 **Use Wrapper** will determine whether or not to wrap the page builder parts in a unique container. The container type and class are set in the following options. If unchecked, the only wrapper used in Page Builder template parts will be whatever HTML the template part itself is using. Using a wrapper will give each part a class with the part slug and the global wrapper class set below.
 
-**Container Type** determines what type of HTML container to wrap the Page Builder parts in. Standard HTML5 elements (`<div>`, `<aside>`, `<section>`, `<article>`) are available, though others can be used if these options are set via `[wds_register_page_builder_options](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_register_page_builder_options-args--array-)`.
+**Container Type** determines what type of HTML container to wrap the Page Builder parts in. Standard HTML5 elements (`<div>`, `<aside>`, `<section>`, `<article>`) are available, though others can be used if these options are set via [`wds_register_page_builder_options`](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_register_page_builder_options-args--array-).
 
 ![Container Type](https://cldup.com/WQDgiLquLX-3000x3000.png)
 
