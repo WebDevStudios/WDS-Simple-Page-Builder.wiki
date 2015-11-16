@@ -8,7 +8,7 @@ The Page Builder Options page is roughly broken up into three sections, the main
 
 ### Main options
 
-![Page Builder Options](https://cldup.com/bKAwgGpZPI-3000x3000.png)
+![Page Builder Options](https://cldup.com/Q4dqYWt1Ja-3000x3000.png)
 
 These options control the core functionality of the Page Builder plugin. 
 
