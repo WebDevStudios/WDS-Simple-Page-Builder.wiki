@@ -38,7 +38,7 @@ You can also call specific layouts in your theme files (using [`get_saved_page_b
 <?php wds_page_builder_area( 'hero' ); ?>
 ```
 
-[More about Saved Layouts →](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Saved-Layouts)
+[More about Saved Layouts →](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Creating-Saved-Layouts)
 
 [More about Areas →](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Areas)
 
