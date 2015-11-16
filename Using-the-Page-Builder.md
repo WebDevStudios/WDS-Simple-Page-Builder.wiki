@@ -9,7 +9,7 @@ Since this is primarily a developer-centric tool with a customer-facing componen
 
 Getting started with the Simple Page Builder for users is pretty simple. 
 
-1. [Set up the options](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Options#main-options). Pay particular attention to the **Template Parts Directory** and **Template Parts Prefix** settings as these are required for the plugin to pull in the correct parts. If your theme was custom-built, you should be able to get this information from your developer.
+1. [Set up the options](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Options#main-options).
 2. (Optional) [Set the default layout](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Options#global-template-parts) or any [custom layouts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Options#saved-layouts) for specific post types.
 3. [Add post- or page-specific layouts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Single-Post-Layouts) on those post/page's Edit screens.
 4. Profit!
