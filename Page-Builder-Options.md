@@ -8,9 +8,13 @@ The Page Builder Options page is broken up into two tabs, the main options and [
 
 These options control the core functionality of the Page Builder plugin. 
 
-**Template Parts Directory** controls where in the currently active theme the Page Builder is going to look for the template parts it uses. The plugin defaults to the `parts` directory.
+**Use Wrapper** will determine whether or not to wrap the page builder parts in a unique container. The container type and class are set in the following options. If unchecked, the only wrapper used in Page Builder template parts will be whatever HTML the template part itself is using. Using a wrapper will give each part a class with the part slug and the global wrapper class set below.
 
-**Template Parts Prefix** is used to specify what prefix you are using to identify your template parts. _Some kind of prefix is required_ because Page Builder will take that input and add a `-` to the end of it. The default is `part` for template parts named like `part-my-part-name.php`. If other template parts are saved in the **Template Parts Directory** but don't have the saved **Template Parts Prefix** (e.g. named something else, like `parts/content-my-part-name.php`), they will be _ignored_. This way, you could, if you wanted, keep all your template parts in the same place and simply give them different prefixes.
+**Container Type** determines what type of HTML container to wrap the Page Builder parts in. Standard HTML5 elements (`<div>`, `<aside>`, `<section>`, `<article>`) are available, though others can be used if these options are set via `[wds_register_page_builder_options](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_register_page_builder_options-args--array-)`.
+
+![Container Type](https://cldup.com/WQDgiLquLX-3000x3000.png)
+
+**Container Class** can be used to add a generic class to the Page Builder part container. Containers will automatically get a specific class for each part, the generic class can be used for styles that affect all Page Builder template parts.
 
 **Allowed Post Types** controls what post types will display the [Page Builder meta box](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Layouts-Individually). **Note:** Other post types can still support the Page Builder outside of those that are selected. This field is used to determine which post types you will be expecting to _specify template parts for individually_ as opposed to using [specific layouts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Saved-Layouts#creating-named-layouts) for certain post types or template files or [setting a default layout](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Saved-Layouts#creating-default-layouts) for all posts of a type.
 
