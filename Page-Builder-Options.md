@@ -1,10 +1,6 @@
 # The Page Builder Options Page
 
-* [Main options](#main-options)
-* [Global Template Parts](#global-template-parts)
-* [Saved Layouts](#saved-layouts)
-
-The Page Builder Options page is roughly broken up into three sections, the main options, Global Template Parts and Saved Layouts.
+The Page Builder Options page is broken up into two tabs, the main options and [Global Area Defaults](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Setting-Global-Defaults).
 
 ### Main options
 
