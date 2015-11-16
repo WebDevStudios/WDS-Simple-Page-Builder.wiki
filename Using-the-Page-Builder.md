@@ -18,7 +18,7 @@ Getting started with the Simple Page Builder for users is pretty simple.
 
 If you're building a theme for yourself or a client, there are a few things you need to implement the Page Builder.
 
-1. [Set up the options](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Options#main-options) or hard code them with `[wds_register_page_builder_options](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_register_page_builder_options-args--array-)` (Recommended). 
+1. [Set up the options](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Options#main-options) or hard code them with [`wds_register_page_builder_options`](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Handy-Functions#wds_register_page_builder_options-args--array-) (Recommended). 
 2. [Add the Page Builder `do_action` into your template files](#adding-the-do_action). This is required. This is the only thing telling WordPress to load the template parts with Page Builder.
 3. [Build your template parts](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Building-Template-Parts-for-Page-Builder).  Make sure you're building the ones you want available to use by Page Builder in the directory and with the prefix defined in the [options](https://github.com/WebDevStudios/WDS-Simple-Page-Builder/wiki/Page-Builder-Options#main-options).
 
