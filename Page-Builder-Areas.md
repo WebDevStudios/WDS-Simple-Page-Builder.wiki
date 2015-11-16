@@ -53,7 +53,7 @@ get_header(); ?>
 
 				<?php endwhile; // end of the loop. ?>
 
-				<?php do_action( 'wds_page_builder_load_parts' ); ?>
+				<?php wds_page_builder_area(); ?>
 
 			</main><!-- #main -->
 		</div><!-- .primary -->
